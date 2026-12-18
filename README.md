@@ -109,9 +109,9 @@ O sistema abrirá em `http://localhost:5173`.
 
 ## Autor
 
-**[Samuel Pereira]**
+**Samuel Pereira**
 [LinkedIn](https://www.linkedin.com/in/samuel-pereira-42532b364/) · [GitHub](https://github.com/SamuelPereira2008)
 
 ## Licença
 
-Defina a licença do projeto (por exemplo, MIT) e adicione o arquivo `LICENSE` à raiz.
+[Licença](LICENSE)
