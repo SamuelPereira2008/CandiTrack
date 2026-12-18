@@ -114,4 +114,5 @@ O sistema abrirá em `http://localhost:5173`.
 
 ## Licença
 
-[Licença](LICENSE)
+Este projeto está licenciado sob a licença MIT.
+Consulte o arquivo [LICENSE](./LICENSE) para mais informações.
