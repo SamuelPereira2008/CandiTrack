@@ -5,9 +5,18 @@ import path from 'node:path';
 import { storybookTest } from '@storybook/addon-vitest/vitest-plugin';
 import { playwright } from '@vitest/browser-playwright';
 
+import { fileURLToPath, URL } from "node:url";
+
 // https://vite.dev/config/
 export default defineConfig({
   plugins: [react()],
+  resolve: {
+    alias: {
+      "@": fileURLToPath(
+        new URL("./src", import.meta.url)
+      ),
+    },
+  },
   test: {
     projects: [
       {

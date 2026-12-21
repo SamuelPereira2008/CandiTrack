@@ -2,7 +2,7 @@
 
 > Organizador de candidaturas de emprego: saiba onde se inscreveu, em que etapa está cada processo e qual é o próximo passo.
 
-![Status](https://img.shields.io/badge/status-em%20planejamento-yellow)
+![Status](https://img.shields.io/badge/status-Esboçando%20Projeto-yellow)
 ![React](https://img.shields.io/badge/React-TypeScript-blue)
 ![Vite](https://img.shields.io/badge/build-Vite-646CFF)
 
@@ -100,7 +100,7 @@ O sistema abrirá em `http://localhost:5173`.
 
 - [x] Definição do problema e do público
 - [x] Criação do projeto com Vite, React e TypeScript
-- [ ] Levantamento de requisitos e histórias de usuário
+- [x] Levantamento de requisitos e histórias de usuário
 - [ ] Rascunho das telas e do visual
 - [ ] Componentes base acessíveis
 - [ ] Funcionalidades da versão 1
