@@ -6,6 +6,49 @@
   <!-- <link rel="icon" type="image/svg+xml" href="/favicon.svg" /> -->
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>canditrack</title>
+  <meta name="color-scheme" content="light dark" />
+
+  <script>
+    (() => {
+      const root = document.documentElement;
+      const storageKey = 'canditrack-theme';
+
+      let mode = 'system';
+
+      try {
+        const saved = localStorage.getItem(storageKey);
+
+        if (
+          saved === 'light' ||
+          saved === 'dark' ||
+          saved === 'system'
+        ) {
+          mode = saved;
+        }
+      } catch {
+        // Sem acesso ao armazenamento, utiliza o modo automático.
+      }
+
+      let resolvedTheme = 'light';
+
+      if (mode === 'dark') {
+        resolvedTheme = 'dark';
+      } else if (mode === 'system') {
+        try {
+          resolvedTheme = window.matchMedia(
+            '(prefers-color-scheme: dark)'
+          ).matches
+            ? 'dark'
+            : 'light';
+        } catch {
+          resolvedTheme = 'light';
+        }
+      }
+
+      root.dataset.theme = resolvedTheme;
+      root.style.colorScheme = resolvedTheme;
+    })();
+  </script>
 </head>
 
 <body>

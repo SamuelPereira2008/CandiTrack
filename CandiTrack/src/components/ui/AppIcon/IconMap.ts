@@ -20,6 +20,7 @@ import {
     faBars,
     faXmark,
     faGear,
+    faCalendarDays,
 } from "@fortawesome/free-solid-svg-icons";
 
 export const iconMap = {
@@ -41,6 +42,7 @@ export const iconMap = {
     more: faEllipsis,
 
     // Calendar
+    calendar: faCalendarDays,
     previous: faChevronLeft,
     next: faChevronRight,
 

@@ -1,0 +1,179 @@
+/* ==========================================
+   LIGHT THEME
+========================================== */
+
+:root,
+:root[data-theme="light"] {
+    color-scheme: light;
+
+    /* Backgrounds */
+    --color-background-page: #F8FAFC;
+    --color-background-column: #F1F5F9;
+
+    /* Surfaces */
+    --color-surface-default: #FFFFFF;
+    --color-surface-elevated: #FFFFFF;
+
+    /* Borders */
+    --color-border-subtle: #E2E8F0;
+    --color-border-field: #64748B;
+
+    /* Text */
+    --color-text-primary: #0F172A;
+    --color-text-secondary: #475569;
+    --color-text-muted: #64748B;
+    --color-text-link: #2563EB;
+
+    /* Brand */
+    --color-brand-primary: #2563EB;
+    --color-brand-primary-hover: #1D4ED8;
+    --color-brand-on-primary: #FFFFFF;
+    --color-brand-soft-background: #EFF6FF;
+    --color-brand-soft-text: #1E40AF;
+    --color-brand-focus-ring: #2563EB;
+
+    /* Status: Info */
+    --color-status-info-text: #1E40AF;
+    --color-status-info-background: #EFF6FF;
+
+    /* Status: Success */
+    --color-status-success-text: #166534;
+    --color-status-success-background: #DCFCE7;
+
+    /* Status: Warning */
+    --color-status-warning-text: #92400E;
+    --color-status-warning-background: #FEF3C7;
+
+    /* Status: Proposal */
+    --color-status-proposal-text: #5B21B6;
+    --color-status-proposal-background: #EDE9FE;
+
+    /* Status: Error */
+    --color-status-error-text: #B91C1C;
+    --color-status-error-background: #FEE2E2;
+
+    /* Neutral badges */
+    --color-badge-neutral-background: #F1F5F9;
+    --color-badge-neutral-text: #475569;
+
+    /* Elevation */
+    --shadow-popup: 0 8px 24px rgba(15, 23, 42, 0.10);
+    --shadow-dragged: 0 4px 12px rgba(15, 23, 42, 0.14);
+}
+
+
+/* ==========================================
+   DARK THEME
+========================================== */
+
+:root[data-theme="dark"] {
+    color-scheme: dark;
+
+    /* Backgrounds */
+    --color-background-page: #0B1120;
+    --color-background-column: #0F172A;
+
+    /* Surfaces */
+    --color-surface-default: #111827;
+    --color-surface-elevated: #1E293B;
+
+    /* Borders */
+    --color-border-subtle: #334155;
+    --color-border-field: #475569;
+
+    /* Text */
+    --color-text-primary: #F1F5F9;
+    --color-text-secondary: #CBD5E1;
+    --color-text-muted: #94A3B8;
+    --color-text-link: #60A5FA;
+
+    /* Brand */
+    --color-brand-primary: #2563EB;
+    --color-brand-primary-hover: #1D4ED8;
+    --color-brand-on-primary: #FFFFFF;
+    --color-brand-soft-background: #172554;
+    --color-brand-soft-text: #93C5FD;
+    --color-brand-focus-ring: #2563EB;
+
+    /* Status: Info */
+    --color-status-info-text: #93C5FD;
+    --color-status-info-background: #172554;
+
+    /* Status: Success */
+    --color-status-success-text: #86EFAC;
+    --color-status-success-background: #052E16;
+
+    /* Status: Warning */
+    --color-status-warning-text: #FCD34D;
+    --color-status-warning-background: #451A03;
+
+    /* Status: Proposal */
+    --color-status-proposal-text: #C4B5FD;
+    --color-status-proposal-background: #2E1065;
+
+    /* Status: Error */
+    --color-status-error-text: #FCA5A5;
+    --color-status-error-background: #450A0A;
+
+    /* Neutral badges */
+    --color-badge-neutral-background: #1E293B;
+    --color-badge-neutral-text: #CBD5E1;
+
+    /* Elevation */
+    --shadow-popup: 0 8px 24px rgba(0, 0, 0, 0.32);
+    --shadow-dragged: 0 4px 12px rgba(0, 0, 0, 0.40);
+}
+
+
+/* ==========================================
+   GLOBAL DESIGN TOKENS
+   Shared by both themes
+========================================== */
+
+:root {
+    /* Spacing */
+    --space-4: 4px;
+    --space-8: 8px;
+    --space-12: 12px;
+    --space-16: 16px;
+    --space-24: 24px;
+    --space-32: 32px;
+    --space-48: 48px;
+    --space-64: 64px;
+
+    /* Layout */
+    --layout-card-padding: 24px;
+    --layout-desktop-gap: 24px;
+    --layout-mobile-gap: 16px;
+    --layout-section-gap: 32px;
+
+    /* Radius */
+    --radius-sm: 8px;
+    --radius-md: 12px;
+    --radius-lg: 16px;
+    --radius-full: 999px;
+
+    /* Typography */
+    --font-family: 'Inter', sans-serif;
+
+    --font-size-label: 12px;
+    --font-size-support: 14px;
+    --font-size-body: 16px;
+    --font-size-section: 20px;
+    --font-size-title: 28px;
+
+    --font-weight-regular: 400;
+    --font-weight-medium: 500;
+    --font-weight-semibold: 600;
+
+    --line-height-label: 16px;
+    --line-height-support: 20px;
+    --line-height-body: 24px;
+    --line-height-section: 28px;
+    --line-height-title: 36px;
+
+    /* Controls */
+    --control-height-desktop: 44px;
+    --control-height-mobile: 48px;
+    --control-min-touch-target: 48px;
+}
