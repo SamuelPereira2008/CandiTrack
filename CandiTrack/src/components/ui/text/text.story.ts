@@ -59,4 +59,5 @@ export const HierarquiaDeTitulos: Story = {
         createElement(Text, { as: 'h6' }, 'Título H6'),
         createElement(Text, { as: 'p' }, 'Texto de parágrafo'),
     ),
+    args: { color: 'textMuted' },
 };
