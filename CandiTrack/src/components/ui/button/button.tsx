@@ -1,21 +1,21 @@
 import type { ButtonHTMLAttributes, ReactNode } from 'react';
 
 import { AppIcon, type AppIconName } from '@/components/ui/AppIcon';
-import { ButtonContainer } from '@/components/common/button/button.style';
-import type { ButtonVariant } from '@/components/common/button/button.style';
+import { ButtonContainer } from '@/components/ui/button/button.style';
+import type { ButtonVariant } from '@/components/ui/button/button.style';
 
 type ButtonBaseProps = Omit<ButtonHTMLAttributes<HTMLButtonElement>, 'children'> & {
     variant?: ButtonVariant;
 };
 
-interface ButtonWithTextProps extends ButtonBaseProps {
+interface IButtonWithTextProps extends ButtonBaseProps {
     children: ReactNode;
     icon?: AppIconName;
     iconPosition?: 'start' | 'end';
     iconOnly?: false;
 }
 
-interface IconOnlyButtonProps extends ButtonBaseProps {
+interface IIconOnlyButtonProps extends ButtonBaseProps {
     'aria-label': string;
     children?: never;
     icon: AppIconName;
@@ -23,7 +23,7 @@ interface IconOnlyButtonProps extends ButtonBaseProps {
     iconPosition?: never;
 }
 
-type ButtonProps = ButtonWithTextProps | IconOnlyButtonProps;
+type ButtonProps = IButtonWithTextProps | IIconOnlyButtonProps;
 
 const Button = ({
     variant = 'primary',

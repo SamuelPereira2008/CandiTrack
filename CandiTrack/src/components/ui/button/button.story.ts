@@ -2,11 +2,11 @@ import { createElement } from 'react';
 import { useState } from 'react';
 import type { Meta, StoryObj } from '@storybook/react-vite';
 
-import { Button } from '@/components/common/button/button';
+import { Button } from '@/components/ui/button/button';
 import { iconMap } from '@/components/ui/AppIcon/IconMap';
 
 const meta = {
-    title: 'Common/Button',
+    title: 'ui/Button',
     component: Button,
     tags: ['autodocs'],
     argTypes: {

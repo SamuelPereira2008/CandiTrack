@@ -2,12 +2,12 @@ import styled from 'styled-components';
 
 type ButtonVariant = 'primary' | 'secondary';
 
-interface ButtonContainerProps {
+interface IButtonContainerProps {
     $variant: ButtonVariant;
     $iconOnly: boolean;
 }
 
-const ButtonContainer = styled.button<ButtonContainerProps>`
+const ButtonContainer = styled.button<IButtonContainerProps>`
     box-sizing: border-box;
     display: inline-flex;
     align-items: center;
